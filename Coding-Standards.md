@@ -5,7 +5,6 @@
 - **Indentation**: Use 2 spaces for indentation.
 - **Line Length**: Limit lines to 200 characters for readability.
 - **Backend Call**: Use capitalize word for MySQL keyword. 
-- **
 
 ---
 
@@ -28,7 +27,6 @@
 
 ## 4. Comments and Documentation
 
-- **Function Documentation**: Use JSDoc-style comments for functions and methods.
 - **Inline Comments**: Add comments to explain complex logic or algorithms.
 - **Comments**: Describe the 'why' not the 'what'. 
 
@@ -37,6 +35,6 @@
 ## 5. UseEffect
 
 - **Logic**: Keep `useEffect()` focused and scoped to a single purpose. 
-- **Format**: Avoid placing too much logic inline inside `useEffect`. Instead, define helper functions outside and call them inside.
+
 
 
