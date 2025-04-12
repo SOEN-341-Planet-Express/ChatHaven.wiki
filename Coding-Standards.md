@@ -10,9 +10,17 @@
 
 ## 2. Naming Conventions
 
-- **Variables and Functions**: Use 'camelCase' (e.g., 'getUserData').
-- **State Naming**: Use descriptive words not random attributes. 
-- **Boolean**: Use descriptive action (e.g, 'isAdmin').
+- **Components**:Use PascalCase and descriptive/meaningful name.
+
+- **Files**: Use PascalCase and descriptive/meaningful name in link with their components name.
+
+- **Props**: Use descriptive name and avoid abbreviation unless it is a very common one.
+
+- **State Variable**: Boolean need validation prefix (is, has) 
+
+- **Function**: Use camelCase and descriptive/meaningful name  
+
+- **Handler**: Use 'handle' prefix for clarity
 
 ---
 
